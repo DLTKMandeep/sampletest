@@ -40,6 +40,14 @@
     "size": 168
   },
   {
+    "path": ".dockerignore",
+    "filename": ".dockerignore",
+    "language": "Other",
+    "component_type": "test",
+    "component_name": "root",
+    "size": 776
+  },
+  {
     "path": "package.json",
     "filename": "package.json",
     "language": "JSON",
@@ -77,7 +85,7 @@
     "language": "JSON",
     "component_type": "test",
     "component_name": ".forgeflow",
-    "size": 2437
+    "size": 5123
   },
   {
     "path": "docs/architecture.md",
@@ -118,6 +126,70 @@
     "component_type": "test",
     "component_name": ".github",
     "size": 641
+  },
+  {
+    "path": "infrastructure/outputs.tf",
+    "filename": "outputs.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 2127
+  },
+  {
+    "path": "infrastructure/main.tf",
+    "filename": "main.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 3575
+  },
+  {
+    "path": "infrastructure/variables.tf",
+    "filename": "variables.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 3133
+  },
+  {
+    "path": "infrastructure/terraform.tfvars.example",
+    "filename": "terraform.tfvars.example",
+    "language": "Other",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 229
+  },
+  {
+    "path": "infrastructure/modules/cluster/main.tf",
+    "filename": "main.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 4856
+  },
+  {
+    "path": "infrastructure/modules/network/main.tf",
+    "filename": "main.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 5766
+  },
+  {
+    "path": "infrastructure/modules/storage/main.tf",
+    "filename": "main.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 4303
+  },
+  {
+    "path": "infrastructure/modules/iam/main.tf",
+    "filename": "main.tf",
+    "language": "Terraform",
+    "component_type": "test",
+    "component_name": "infrastructure",
+    "size": 6173
   },
   {
     "path": "src/App.css",
