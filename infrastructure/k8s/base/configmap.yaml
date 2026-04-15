@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sample-react-app-config
+  labels:
+    app.kubernetes.io/name: sample-react-app
+data:
+  ENVIRONMENT: "dev"
+  LOG_LEVEL: "info"
+  APP_NAME: "sample-react-app"

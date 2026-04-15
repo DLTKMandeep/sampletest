@@ -1,226 +1,288 @@
-[
-  {
-    "path": "index.html",
-    "filename": "index.html",
-    "language": "HTML",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 361
-  },
-  {
-    "path": ".DS_Store",
-    "filename": ".DS_Store",
-    "language": "Other",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 6148
-  },
-  {
-    "path": "Dockerfile",
-    "filename": "Dockerfile",
-    "language": "Docker",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 219
-  },
-  {
-    "path": "vite.config.js",
-    "filename": "vite.config.js",
-    "language": "JavaScript",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 163
-  },
-  {
-    "path": "README.md",
-    "filename": "README.md",
-    "language": "Markdown",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 168
-  },
-  {
-    "path": ".dockerignore",
-    "filename": ".dockerignore",
-    "language": "Other",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 776
-  },
-  {
-    "path": "package.json",
-    "filename": "package.json",
-    "language": "JSON",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 241
-  },
-  {
-    "path": ".env",
-    "filename": ".env",
-    "language": "Other",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 107
-  },
-  {
-    "path": "docker-compose.yml",
-    "filename": "docker-compose.yml",
-    "language": "YAML",
-    "component_type": "test",
-    "component_name": "root",
-    "size": 141
-  },
-  {
-    "path": "staging/forgeflow_stages.md",
-    "filename": "forgeflow_stages.md",
-    "language": "Markdown",
-    "component_type": "test",
-    "component_name": "staging",
-    "size": 6779
-  },
-  {
-    "path": ".forgeflow/inventory.json",
-    "filename": "inventory.json",
-    "language": "JSON",
-    "component_type": "test",
-    "component_name": ".forgeflow",
-    "size": 5123
-  },
-  {
-    "path": "docs/architecture.md",
-    "filename": "architecture.md",
-    "language": "Markdown",
-    "component_type": "test",
-    "component_name": "docs",
-    "size": 219
-  },
-  {
-    "path": "docs/api.md",
-    "filename": "api.md",
-    "language": "Markdown",
-    "component_type": "test",
-    "component_name": "docs",
-    "size": 206
-  },
-  {
-    "path": "public/index.html",
-    "filename": "index.html",
-    "language": "HTML",
-    "component_type": "test",
-    "component_name": "public",
-    "size": 317
-  },
-  {
-    "path": ".github/workflows/forgeflow-ci.yml",
-    "filename": "forgeflow-ci.yml",
-    "language": "YAML",
-    "component_type": "test",
-    "component_name": ".github",
-    "size": 240
-  },
-  {
-    "path": ".github/workflows/forgeflow-pipeline.yml",
-    "filename": "forgeflow-pipeline.yml",
-    "language": "YAML",
-    "component_type": "test",
-    "component_name": ".github",
-    "size": 641
-  },
-  {
-    "path": "infrastructure/outputs.tf",
-    "filename": "outputs.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 2127
-  },
-  {
-    "path": "infrastructure/main.tf",
-    "filename": "main.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 3575
-  },
-  {
-    "path": "infrastructure/variables.tf",
-    "filename": "variables.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 3133
-  },
-  {
-    "path": "infrastructure/terraform.tfvars.example",
-    "filename": "terraform.tfvars.example",
-    "language": "Other",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 229
-  },
-  {
-    "path": "infrastructure/modules/cluster/main.tf",
-    "filename": "main.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 4856
-  },
-  {
-    "path": "infrastructure/modules/network/main.tf",
-    "filename": "main.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 5766
-  },
-  {
-    "path": "infrastructure/modules/storage/main.tf",
-    "filename": "main.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 4303
-  },
-  {
-    "path": "infrastructure/modules/iam/main.tf",
-    "filename": "main.tf",
-    "language": "Terraform",
-    "component_type": "test",
-    "component_name": "infrastructure",
-    "size": 6173
-  },
-  {
-    "path": "src/App.css",
-    "filename": "App.css",
-    "language": "CSS",
-    "component_type": "test",
-    "component_name": "src",
-    "size": 605
-  },
-  {
-    "path": "src/index.css",
-    "filename": "index.css",
-    "language": "CSS",
-    "component_type": "test",
-    "component_name": "src",
-    "size": 1195
-  },
-  {
-    "path": "src/main.jsx",
-    "filename": "main.jsx",
-    "language": "React",
-    "component_type": "test",
-    "component_name": "src",
-    "size": 231
-  },
-  {
-    "path": "src/App.jsx",
-    "filename": "App.jsx",
-    "language": "React",
-    "component_type": "test",
-    "component_name": "src",
-    "size": 265
+{
+  "inventory": [
+    {
+      "path": "index.html",
+      "filename": "index.html",
+      "language": "HTML",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 361
+    },
+    {
+      "path": ".DS_Store",
+      "filename": ".DS_Store",
+      "language": "Other",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 6148
+    },
+    {
+      "path": "Dockerfile",
+      "filename": "Dockerfile",
+      "language": "Docker",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 219
+    },
+    {
+      "path": "vite.config.js",
+      "filename": "vite.config.js",
+      "language": "JavaScript",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 163
+    },
+    {
+      "path": "README.md",
+      "filename": "README.md",
+      "language": "Markdown",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 168
+    },
+    {
+      "path": ".dockerignore",
+      "filename": ".dockerignore",
+      "language": "Other",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 776
+    },
+    {
+      "path": "package.json",
+      "filename": "package.json",
+      "language": "JSON",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 241
+    },
+    {
+      "path": ".env",
+      "filename": ".env",
+      "language": "Other",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 107
+    },
+    {
+      "path": "docker-compose.yml",
+      "filename": "docker-compose.yml",
+      "language": "YAML",
+      "component_type": "test",
+      "component_name": "root",
+      "size": 141
+    },
+    {
+      "path": "staging/forgeflow_stages.md",
+      "filename": "forgeflow_stages.md",
+      "language": "Markdown",
+      "component_type": "test",
+      "component_name": "staging",
+      "size": 6779
+    },
+    {
+      "path": "docs/architecture.md",
+      "filename": "architecture.md",
+      "language": "Markdown",
+      "component_type": "test",
+      "component_name": "docs",
+      "size": 219
+    },
+    {
+      "path": "docs/api.md",
+      "filename": "api.md",
+      "language": "Markdown",
+      "component_type": "test",
+      "component_name": "docs",
+      "size": 206
+    },
+    {
+      "path": "public/index.html",
+      "filename": "index.html",
+      "language": "HTML",
+      "component_type": "test",
+      "component_name": "public",
+      "size": 317
+    },
+    {
+      "path": ".github/workflows/forgeflow-ci.yml",
+      "filename": "forgeflow-ci.yml",
+      "language": "YAML",
+      "component_type": "test",
+      "component_name": ".github",
+      "size": 240
+    },
+    {
+      "path": ".github/workflows/forgeflow-pipeline.yml",
+      "filename": "forgeflow-pipeline.yml",
+      "language": "YAML",
+      "component_type": "test",
+      "component_name": ".github",
+      "size": 641
+    },
+    {
+      "path": "infrastructure/outputs.tf",
+      "filename": "outputs.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 2127
+    },
+    {
+      "path": "infrastructure/main.tf",
+      "filename": "main.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 3575
+    },
+    {
+      "path": "infrastructure/variables.tf",
+      "filename": "variables.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 3133
+    },
+    {
+      "path": "infrastructure/terraform.tfvars.example",
+      "filename": "terraform.tfvars.example",
+      "language": "Other",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 229
+    },
+    {
+      "path": "infrastructure/modules/cluster/main.tf",
+      "filename": "main.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 4856
+    },
+    {
+      "path": "infrastructure/modules/network/main.tf",
+      "filename": "main.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 5766
+    },
+    {
+      "path": "infrastructure/modules/storage/main.tf",
+      "filename": "main.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 4303
+    },
+    {
+      "path": "infrastructure/modules/iam/main.tf",
+      "filename": "main.tf",
+      "language": "Terraform",
+      "component_type": "test",
+      "component_name": "infrastructure",
+      "size": 6173
+    },
+    {
+      "path": "src/App.css",
+      "filename": "App.css",
+      "language": "CSS",
+      "component_type": "test",
+      "component_name": "src",
+      "size": 605
+    },
+    {
+      "path": "src/index.css",
+      "filename": "index.css",
+      "language": "CSS",
+      "component_type": "test",
+      "component_name": "src",
+      "size": 1195
+    },
+    {
+      "path": "src/main.jsx",
+      "filename": "main.jsx",
+      "language": "JavaScript (React)",
+      "component_type": "test",
+      "component_name": "src",
+      "size": 231
+    },
+    {
+      "path": "src/App.jsx",
+      "filename": "App.jsx",
+      "language": "JavaScript (React)",
+      "component_type": "test",
+      "component_name": "src",
+      "size": 265
+    }
+  ],
+  "summary": {
+    "primary_language": "Terraform",
+    "languages": {
+      "Terraform": {
+        "count": 7,
+        "percentage": 30.4
+      },
+      "Markdown": {
+        "count": 4,
+        "percentage": 17.4
+      },
+      "YAML": {
+        "count": 3,
+        "percentage": 13.0
+      },
+      "HTML": {
+        "count": 2,
+        "percentage": 8.7
+      },
+      "CSS": {
+        "count": 2,
+        "percentage": 8.7
+      },
+      "JavaScript (React)": {
+        "count": 2,
+        "percentage": 8.7
+      },
+      "Docker": {
+        "count": 1,
+        "percentage": 4.3
+      },
+      "JavaScript": {
+        "count": 1,
+        "percentage": 4.3
+      },
+      "JSON": {
+        "count": 1,
+        "percentage": 4.3
+      }
+    },
+    "frameworks": [
+      "Docker Compose",
+      "React"
+    ],
+    "total_files": 27,
+    "components": {
+      "root": 9,
+      "infrastructure": 8,
+      "src": 4,
+      "docs": 2,
+      ".github": 2,
+      "staging": 1,
+      "public": 1
+    },
+    "types": {
+      "test": 27
+    },
+    "entry_points": [],
+    "git": {
+      "is_git_repo": true,
+      "branch": "master",
+      "commit_count": 4,
+      "last_commit": "2026-02-09 12:48:38 -0500",
+      "remotes": [
+        "origin"
+      ]
+    }
   }
-]
+}
